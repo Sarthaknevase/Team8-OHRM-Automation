@@ -1,0 +1,26 @@
+{
+  "name": "orangehrm_leavemanagement",
+  "version": "1.0.0",
+  "description": "OrangeHRM Leave Management BDD Cucumber Playwright Automation",
+  "main": "index.js",
+  "scripts": {
+    "test:pom": "npx playwright test",
+    "test:bdd": "npx cucumber-js",
+    "test:bdd:chrome": "node utils/runCrossBrowser.js chrome",
+    "test:bdd:edge": "node utils/runCrossBrowser.js edge",
+    "test:bdd:firefox": "node utils/runCrossBrowser.js firefox",
+    "test:bdd:cross-browser": "node utils/runCrossBrowser.js all"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "devDependencies": {
+    "@cucumber/cucumber": "^11.0.0",
+    "@playwright/test": "^1.50.0",
+    "@types/node": "^22.0.0",
+    "playwright": "^1.50.0"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "exceljs": "^4.4.0"
+  }
+}

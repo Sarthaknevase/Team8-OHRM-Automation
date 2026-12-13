@@ -1,0 +1,3 @@
+name,fromDate,toDate,expectedWorkingDays
+Fresh January weekend range,2027-01-07,2027-01-13,5
+Fresh February weekend range,2027-02-17,2027-02-23,5
