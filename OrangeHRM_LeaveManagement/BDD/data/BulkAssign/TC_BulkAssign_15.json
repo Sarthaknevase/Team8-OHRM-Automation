@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Fresh July weekend range one",
+    "fromDate": "2027-07-21",
+    "toDate": "2027-07-25",
+    "expectedWorkingDays": 3
+  },
+  {
+    "name": "Fresh July weekend range two",
+    "fromDate": "2027-07-28",
+    "toDate": "2027-08-01",
+    "expectedWorkingDays": 3
+  }
+]
